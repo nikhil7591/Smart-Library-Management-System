@@ -2,7 +2,7 @@ package SmartLIbrarySystem;
 
 import java.util.HashMap;
 import java.util.Map;
-
+ 
 public class Authentication {
     private final Map<String, String> adminCredentials;
     private final Map<String, String> userCredentials;
@@ -80,4 +80,5 @@ public class Authentication {
     public boolean isAdmin() {
         return currentRole.equals("admin");
     }
+
 }
